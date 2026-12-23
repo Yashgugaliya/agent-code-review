@@ -1,0 +1,14 @@
+{
+  "name": "strict-code-review-marketplace",
+  "owner": {
+    "name": "Yash Gugaliya"
+  },
+  "description": "A strict, self-improving Claude Code reviewer: lint-equivalent issues, SOLID, reuse/DRY, comment standards, scope-creep, and a critical-files flag.",
+  "plugins": [
+    {
+      "name": "strict-code-review",
+      "source": "./plugins/strict-code-review",
+      "description": "Strict, self-improving diff review: lint-equivalent issues, SOLID, reuse/DRY, comment standards, scope-creep, and a critical-files flag. Comments by default, applies fixes on request."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "strict-code-review",
+  "version": "1.1.0",
+  "description": "Strict, self-improving code review on a diff/PR: lint-equivalent issues, SOLID, reuse/DRY, comment standards, scope-creep, and a critical-files flag. Leaves suggested-fix comments by default; applies fixes only when asked.",
+  "author": {
+    "name": "Yash Gugaliya"
+  },
+  "license": "MIT"
+}
